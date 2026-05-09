@@ -1,0 +1,145 @@
+body {
+    font-family: 'Cairo', sans-serif;
+    background-color: #0d0d12;
+    color: #ffffff;
+}
+
+/* هون بصمم ب navbar  */
+.navbar {
+    background-color: ;
+    backdrop-filter: blur(2px);
+    padding: 1.2rem 0;
+}
+.navbar-brand span { color: #6c5ce7; }
+.nav-link { font-weight: 500; transition: 0.3s; }
+.nav-link:hover { color: #6c5ce7 !important; }
+
+
+.hero-section {
+    min-height: 100vh;
+    position: relative;
+    overflow: hidden;
+    padding-top: 100px;
+}
+
+/* تعديل حجم الصوره  هون */
+.profile-photo {
+    display: inline-block;
+    border-radius: 50%;
+
+    padding: 8px; 
+    /* هون بخلي الخلفيه بلون متدرج*/
+    background: linear-gradient(45deg, #6c5ce7, #ff69b4); 
+    box-shadow: 0 0 25px rgba(108, 92, 231, 0.3);
+}
+
+.profile-img {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    /* هون اطار عشان يفصل الصوره*/
+    border: 3px solid #0d0d12; 
+}
+.profile-img {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #0d0d12;
+}
+
+/* هون ايقونات لتصميم */
+.social-icons a {
+    color: #6c5ce7;
+    font-size: 1.5rem;
+    margin-inline-end: 15px;
+    transition: 0.3s;
+}
+.social-icons a:hover { color: #ff69b4; }
+
+
+.btn-primary {
+    background-color: #6c5ce7;
+    border: none;
+}
+.btn-primary:hover {
+    background-color: #5b4cc4;
+    transform: translateY(-3px);
+}
+ 
+
+
+
+/* التصميم الاساسي للصوره*/
+.profile-img {
+    border-radius: 50%; 
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    border: 2px solid rgba(108, 92, 231, 0.3); 
+    position: relative;
+    z-index: 2;
+}
+
+/* انيمشن النبض*/
+@keyframes neon-pulse {
+    0% {
+        box-shadow: 0 0 5px #6c5ce7, 0 0 10px #6c5ce7;
+    }
+    50% {
+        box-shadow: 0 0 20px #6c5ce7, 0 0 40px #a29bfe, 0 0 60px #6c5ce7;
+    }
+    100% {
+        box-shadow: 0 0 5px #6c5ce7, 0 0 10px #6c5ce7;
+    }
+}
+
+/* تأثير الماوس*/
+.profile-img:hover {
+    transform: scale(1.05); 
+    border-color: #a29bfe; 
+    animation: neon-pulse 1.5s infinite;
+    cursor: pointer;
+}
+.profile-photo::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    height: 90%;
+    background: rgba(108, 92, 231, 0.2);
+    filter: blur(50px);
+    border-radius: 50%;
+    z-index: 1;
+    transition: opacity 0.5s ease;
+}
+
+.profile-photo:hover::after {
+    background: rgba(108, 92, 231, 0.4); 
+}
+
+/* التموجات هون */
+.wave-container {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    line-height: 0;
+    z-index: -1;
+}
+.wave-svg {
+    width: 100%;
+    height: auto;
+}
+.hero-content h3 {
+    color: #6c5ce7 !important; 
+}
+
+ .hero-content {
+    position: relative;
+    z-index: 5;
+}
+
+.wave-container {
+    pointer-events: none;
+}
